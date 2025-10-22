@@ -1,0 +1,57 @@
+# Build results
+bin/
+obj/
+platforms/
+
+# User-specific files
+*.user
+*.userosscache
+*.suo
+*.sln.docstates
+*.vs/
+.vs/
+
+# Generated files
+*.dbmdl
+*.dbproj.schemaview
+*.pdb
+
+# Logs
+*.log
+
+# NuGet
+*.nupkg
+packages/
+*.snupkg
+.nuget/
+project.lock.json
+project.fragment.lock.json
+
+# macOS
+.DS_Store
+
+# Windows
+Thumbs.db
+Desktop.ini
+
+# JetBrains Rider
+.idea/
+
+# Visual Studio Code
+.vscode/
+.vscode-test/
+
+# MAUI specific
+Resources/Raw/*.zip
+Resources/Raw/*.mp4
+Resources/Raw/*.wav
+Resources/Raw/*.jpg
+Resources/Raw/*.png
+
+# Configuration
+appsettings.*.json
+
+# Others
+*.sqlite3
+*.db
+*.bak
