@@ -1,0 +1,1 @@
+23/10/2025 - This will be a personal project. The idea of creating a registration app for my church came up and I decided to take it on and develop. This readme file will show my progress and details about the app through development.
